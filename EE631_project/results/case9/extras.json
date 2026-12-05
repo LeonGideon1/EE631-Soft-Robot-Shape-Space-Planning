@@ -1,0 +1,38 @@
+{
+ "failure_demo": {
+  "box_centre_mm": [
+   -18.39240543003117,
+   26.66853938055095,
+   11.070939682216123
+  ],
+  "start_degree": 0,
+  "dijkstra_success": false,
+  "astar_success": false,
+  "dijkstra_explored": 1,
+  "astar_explored": 1,
+  "original_repo_returns": [
+   262
+  ]
+ },
+ "route_changes": [
+  {
+   "lam": 6.1,
+   "path": [
+    87,
+    426,
+    661,
+    70,
+    171,
+    951,
+    262
+   ],
+   "cost": 15.548345105066163,
+   "min_gap": 4.985989383811219
+  }
+ ],
+ "precomputed_h": {
+  "h_precompute_ms": 2.880067999996072,
+  "astar_search_ms": 1.1507540000010863,
+  "dijkstra_ms": 0.983650999998531
+ }
+}

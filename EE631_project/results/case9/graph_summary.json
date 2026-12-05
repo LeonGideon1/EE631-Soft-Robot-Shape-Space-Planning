@@ -1,0 +1,21 @@
+{
+ "case": 9,
+ "student_id": 25256064,
+ "start": 87,
+ "goal": 262,
+ "box_centre_mm": [
+  -21,
+  -2,
+  58
+ ],
+ "lambda_assigned": 1.7,
+ "N": 1002,
+ "candidate_edges": 11219,
+ "rejected_edges": 1672,
+ "allowed_edges": 9547,
+ "edges_with_penalty": 1521,
+ "nodes_with_gap_le_0": 115,
+ "start_gap_mm": 24.165836162533004,
+ "goal_gap_mm": 9.877146373681908,
+ "build_time_s": 2.385280795
+}

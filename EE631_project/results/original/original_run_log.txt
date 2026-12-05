@@ -1,0 +1,12 @@
+Shortest path from 1000 to 1 found in 0.004 seconds.
+Shortest path from 1 to 1000 found in 0.001 seconds.
+
+=== Path metrics ===
+                                          Value
+num_nodes                                17.000
+E_l2 (quadratic effort = energy)         19.617
+TV (total variation: smoothness of path)  5.460
+L_tip (workspace tip path length)         0.275
+L_shape (RMS shape-space path length)     0.139
+
+Total wall time of main.py (incl. graph build): 2.92 s
