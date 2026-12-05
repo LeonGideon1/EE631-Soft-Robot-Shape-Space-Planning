@@ -11,9 +11,9 @@ Start 87, goal 262, box centre (-21,-2,58) mm, lambda 1.7.
 
 ## Run (Python 3.10+; pip install numpy scipy scikit-learn pandas matplotlib networkx python-docx)
 
-python run_original.py     # original example only
-python run_case.py         # Case 9 only: results table + 6 figures (penalty, tip cloud, shapes, 3D routes, activations/gaps, bars)
-python extras.py           # failure demo, lambda sweep (route changes ~6.1), precomputed-heuristic timing
+py run_original.py     # original example only
+py run_case.py         # Case 9 only: results table + 6 figures (penalty, tip cloud, shapes, 3D routes, activations/gaps, bars)
+py extras.py           # failure demo, lambda sweep (route changes ~6.1), precomputed-heuristic timing
 Add --save to write files instead (run_original.py --save -> results/original, run_case.py --save -> results/case9, extras.py --save).
 
 planner.py (graph, 21-sample collision check, penalty, Dijkstra, A*), run_case.py, run_original.py, extras.py.
